@@ -1,8 +1,8 @@
 {
   "name": "tafheem-quran",
   "displayName": "Tafheem-ul-Quran",
-  "version": "1.0.0",
-  "description": "Search and quote Tafheem-ul-Quran (Maududi), the six major hadith collections, Islamic books and history from tafheemulquran.net, with a link to every source. Read-only, no key.",
+  "version": "1.1.0",
+  "description": "Search and quote Tafheem-ul-Quran (Maududi), hadith (the six major collections, Muwatta Malik, the Forty Hadith), Islamic books and history from tafheemulquran.net, with a link to every source. Read-only, no key.",
   "author": {
     "name": "Tafheem Research Lab",
     "email": "tafheem2026@gmail.com",
